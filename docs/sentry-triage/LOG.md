@@ -40,3 +40,16 @@ Open sentry/ PRs: #22 (FONO-G, pr-open, draft). Others are log-only PRs.
 - Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
 - FONO-G: pr-open (#22), did not recur; verify count drops after build 124+ ships.
 - FONO-6: not in window; status unchanged (new, cause unconfirmed, talk-loop code absent from main).
+
+## 2026-11-29
+
+Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs #1-#24. No second PR opened for any issue.
+
+### FONO-6 — `Error: audio_start_narrowband` (ESCALATE)
+- Recurred 2026-11-28 12:40 UTC (19 events total, 1 user, Berlin). Release com.nihtavci.fono@1.1.0+124, iPhone17,2, iOS 27.2.1, handled=yes. Related: FONO-D (same stack).
+- Frames: `startEngine` hooks/useTalkSession.ts:4986 -> `reportAudioDiag` lib/audioDiag.ts:43 (deliberate `captureError`). Context: hands-free, BluetoothHFP output, 16 kHz session rate, VoiceChat mode, VPIO enabled, vpioSetupCount 1.
+- Root cause: **cause unconfirmed**. `lib/audioDiag.ts` and `hooks/useTalkSession.ts` are not in origin/main (grep confirmed), so the frames cannot be read. Likely expected behavior for Bluetooth HFP (16 kHz); may only need downgrading to a warning/breadcrumb. No guess-fix.
+- Seen in 4+ daily runs (11-05 as FONO-D, 11-22, 11-24, 11-25, 11-29), still on build 124 -> status: escalate (attempts: 0).
+- Needs owner: add the talk-loop source to this repo (or point the routine at the repo that has it).
+
+### FONO-G — pr-open (#22), did not recur; verify count drops after build 125+ ships (FONO-6 shows build 124 is still current).
