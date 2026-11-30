@@ -53,3 +53,9 @@ Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs #1-#24. No second PR ope
 - Needs owner: add the talk-loop source to this repo (or point the routine at the repo that has it).
 
 ### FONO-G — pr-open (#22), did not recur; verify count drops after build 125+ ships (FONO-6 shows build 124 is still current).
+
+## 2026-11-30
+
+- Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
+- FONO-G: pr-open (#22), did not recur; verify count drops after build 125+ ships.
+- FONO-6: not in window; status escalate (talk-loop source absent from main), unchanged.
