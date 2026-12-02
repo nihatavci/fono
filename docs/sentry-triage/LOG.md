@@ -71,3 +71,10 @@ Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs. `gh pr list` blocked (G
 - Status: new/regressed (attempts: 0). Seen in 1 daily run. Next run: if it recurs, pull the JS-thread frames (thread 9) and check source map upload for build 133.
 
 ### FONO-G / FONO-6 — not in 24h window; status unchanged (pr-open #22 / escalate, talk-loop source absent from main).
+
+## 2026-12-02
+
+- Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
+- FONO-3: not in window; status new/regressed (cause unconfirmed); if it recurs, pull JS-thread frames and check source map upload for build 133.
+- FONO-G: pr-open (#22), did not recur; verify count drops after build 125+ ships.
+- FONO-6: not in window; status escalate (talk-loop source absent from main), unchanged.
