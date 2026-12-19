@@ -247,3 +247,8 @@ Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs. `gh pr list` blocked (G
 
 - Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
 - FONO-3: not in window; status new/regressed (cause unconfirmed). FONO-G: pr-open (#22 merged per main history; verify count after build 125+). FONO-6: escalate (talk-loop source absent), unchanged.
+
+## 2026-12-19
+- Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
+- FONO-3: not in window; status new/regressed (cause unconfirmed), unchanged.
+- FONO-G: pr-open (#22), did not recur. FONO-6: escalate (talk-loop source absent from main), unchanged.
