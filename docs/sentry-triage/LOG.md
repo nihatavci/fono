@@ -252,3 +252,14 @@ Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs. `gh pr list` blocked (G
 - Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
 - FONO-3: not in window; status new/regressed (cause unconfirmed), unchanged.
 - FONO-G: pr-open (#22), did not recur. FONO-6: escalate (talk-loop source absent from main), unchanged.
+
+## 2026-12-20
+
+### FONO-B — `App Hanging: App hanging for at least 2000 ms` — ignored: single old-build cold-start hang
+- First seen 2026-10-23, last 2026-12-19 11:55 UTC; 3 events total, 1 user (Berlin). Release com.nihtavci.fono@1.1.0+104 (build_type test), iPhone16,1, iOS 18.7.8, free memory ~185 MB.
+- Evidence: the main-thread stack has only dyld/main/UIApplicationMain frames (no app code). Breadcrumbs show a cold start (app-config, PostHog, AppsFlyer, OneSignal, Supabase all 200) and the hang during the streak-moment screen load. Build 104 is far behind current (133+). Not attributable to repo code. **cause unconfirmed**, no guess-fix.
+- Status: ignored (low impact, stale build). Re-evaluate if it appears on a current build.
+
+- FONO-3: not in window; status new/regressed (cause unconfirmed), unchanged.
+- FONO-G: PR #22 merged; did not recur. FONO-6: escalate (talk-loop source absent from main), unchanged.
+- Open sentry/ PRs (REST): stacked log-only PRs #35-#46. No fix PR opened. Merge the latest log PR to land the full log.
