@@ -229,3 +229,7 @@ Open sentry/ PRs: #22 (FONO-G, draft) plus log-only PRs. `gh pr list` blocked (G
 - Run aborted: Sentry MCP server refused the stored sign-in (needs re-authorization). No issues were read.
 - No fixes, no PRs. Next run must verify Sentry access first.
 - Update 2026-12-07 08:57 UTC: the Sentry connector was reconnected and answers again. Unresolved in coupleai/fono over 7 days: only FONO-3 (last seen 2026-12-01, build 133). Release 1.1.0+139 shows no events.
+
+## 2026-12-25
+- Sentry coupleai/fono: 0 unresolved issues in the last 24h. Clean run, no fixes.
+- FONO-3: not in window; status new/regressed (cause unconfirmed). FONO-G: pr-open (#22). FONO-6: escalate (talk-loop source absent from main), unchanged.
